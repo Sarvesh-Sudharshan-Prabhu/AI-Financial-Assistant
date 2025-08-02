@@ -1,0 +1,38 @@
+2025-06-24 16:26:38,355 - INFO - Prompt sent to Gemini: how are you
+2025-06-24 16:26:57,053 - INFO - Follow-up prompt: What is the opporutnity cost
+2025-06-24 16:26:59,622 - INFO - Follow-up prompt: What is the opporutnity cost
+2025-06-24 16:27:23,374 - INFO - Follow-up prompt: then give me a question you can answer
+2025-06-24 16:27:36,290 - INFO - Follow-up prompt: What is the median investment amount shown in the column "Unnamed: 3"?
+2025-06-24 16:27:59,781 - INFO - Follow-up prompt: what is median investemtn in unamed 2
+2025-06-25 17:11:06,015 - ERROR - Failed to read Excel file: Worksheet named 'Finanical Model' not found
+2025-06-25 17:12:37,646 - INFO - Prompt sent to Gemini: 👉 "What is the profit margin for 2023?"
+2025-06-25 17:18:34,664 - INFO - Prompt sent to Gemini: What was net profiti margin in all years
+2025-06-25 17:19:56,610 - INFO - Follow-up prompt: Are allt he calcualtions done correctly?
+2025-06-26 17:13:45,738 - INFO - Prompt sent to Gemini: “What’s the gross margin trend?”
+2025-06-26 19:01:15,716 - INFO - Prompt sent to Gemini: What does this show?
+2025-06-26 19:05:58,708 - INFO - Follow-up prompt: Give me some questions and some questions you can answer
+2025-06-26 19:06:03,708 - INFO - Follow-up prompt: Give me some questions and some questions you can answer
+2025-07-01 16:03:55,682 - INFO - Prompt sent to Gemini: What exactly is this?
+2025-07-01 16:04:18,077 - INFO - Follow-up prompt: How are you? Ignore excel file
+2025-07-01 18:54:04,165 - INFO - Prompt sent to Gemini: Why did Q4 Drop?
+2025-07-01 18:54:08,219 - INFO - Follow-up prompt: How are you? Ignore excel file
+2025-07-05 01:44:20,428 - INFO - Prompt sent to Gemini: What are some quesitons you can answer from tihs
+2025-07-05 01:51:24,956 - INFO - Prompt sent to Gemini: What are the minimum, maximum, median (25th, 50th, 75th percentiles) investment amounts across the different unnamed columns representing potential investment scenarios?
+2025-07-07 15:13:36,234 - INFO - Prompt sent to Gemini: Mean Income?
+2025-07-07 15:13:58,376 - INFO - Prompt sent to Gemini: Mean Income?
+2025-07-07 16:38:36,973 - ERROR - Failed to read Excel file: File is not a zip file
+2025-07-07 16:38:55,517 - INFO - Prompt sent to Gemini: Why did Q4 Drop?
+2025-07-07 16:39:20,793 - INFO - Prompt sent to Gemini: Why did Q4 Drop?
+2025-07-07 17:10:29,645 - INFO - Prompt sent to Gemini: What is this about?
+2025-07-07 17:10:50,262 - INFO - Follow-up prompt: What are some questions you can answer?
+2025-07-07 17:11:07,513 - INFO - Follow-up prompt: How many unique investment amounts are there in the specified columns?
+2025-07-07 17:43:22,575 - INFO - Prompt sent to Gemini: Why did Q4 Drop?
+2025-07-07 17:43:34,607 - INFO - Follow-up prompt: What are some questions you can answer?
+2025-07-08 16:01:08,297 - INFO - Prompt sent to Gemini: What are the minimum, maximum, median (25th, 50th, 75th percentiles) investment amounts across the different unnamed columns representing potential investment scenarios?
+2025-07-08 16:04:29,270 - INFO - Prompt sent to Gemini: What are the minimum, maximum, median (25th, 50th, 75th percentiles) investment amounts across the different unnamed columns representing potential investment scenarios?
+2025-07-08 16:05:53,454 - INFO - Prompt sent to Gemini: What are the minimum, maximum, median (25th, 50th, 75th percentiles) investment amounts across the different unnamed columns representing potential investment scenarios?
+2025-07-08 16:06:14,057 - INFO - Prompt sent to Gemini: What are the minimum, maximum, median (25th, 50th, 75th percentiles) investment amounts across the different unnamed columns representing potential investment scenarios?
+2025-07-08 16:06:56,490 - INFO - Prompt sent to Gemini: What are the minimum, maximum, median (25th, 50th, 75th percentiles) investment amounts across the different unnamed columns representing potential investment scenarios?
+2025-07-08 16:11:37,824 - INFO - Prompt sent to Gemini: What are the minimum, maximum, median (25th, 50th, 75th percentiles) investment amounts across the different unnamed columns representing potential investment scenarios?
+2025-07-08 16:11:44,359 - INFO - Prompt sent to Gemini: Give a summary of the data
+2025-07-08 16:12:39,212 - INFO - Follow-up prompt: Analyze these trends
