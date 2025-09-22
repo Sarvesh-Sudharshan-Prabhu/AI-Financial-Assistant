@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ModelMind AI – Upload Result</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet" />
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg, #0a0a0a 0%, #1e3c72 100%);
+      color: #e0e7ff;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+      padding: 60px 30px;
+      overflow-y: auto;
+      font-size: 1.2rem;
+    }
+    .card {
+      width: 100%;
+      max-width: 900px;
+      background: rgba(15, 15, 15, 0.85);
+      backdrop-filter: blur(14px);
+      border-radius: 20px;
+      box-shadow: 0 12px 50px rgba(0, 126, 255, 0.7);
+      border: 1.5px solid #006eff;
+      padding: 50px 60px;
+      overflow-x: auto;
+      color: #e0e7ff;
+    }
+    h1, h2 {
+      font-weight: 600;
+      font-size: 2rem;
+      color: #93c5fd;
+    }
+    .info {
+      margin-bottom: 30px;
+      text-align: center;
+      color: #bfdbfe;
+    }
+    a.button {
+      display: block;
+      width: 220px;
+      margin: 40px auto 0;
+      padding: 16px 0;
+      background-color: #3b82f6;
+      color: #e0e7ff;
+      text-align: center;
+      border-radius: 12px;
+      text-decoration: none;
+      font-size: 1.2rem;
+    }
+    form input[type="text"] {
+      width: 100%;
+      padding: 16px;
+      margin-top: 12px;
+      border-radius: 10px;
+      border: 1.5px solid #3b82f6;
+      background: rgba(59, 130, 246, 0.15);
+      color: #e0e7ff;
+      font-size: 1.2rem;
+    }
+    form input[type="submit"] {
+      margin-top: 15px;
+      width: 100%;
+      padding: 18px;
+      font-weight: 700;
+      font-size: 1.2rem;
+      background: #3b82f6;
+      border: none;
+      border-radius: 12px;
+      color: #0a0a0a;
+      cursor: pointer;
+    }
+    .ai-answer {
+      background: rgba(59, 130, 246, 0.1);
+      border: 1px solid rgba(59, 130, 246, 0.3);
+      border-radius: 12px;
+      padding: 25px;
+      margin: 20px 0;
+      line-height: 1.7;
+    }
+    .ai-answer p {
+      margin: 0;
+      color: #e0e7ff;
+      font-size: 1.2rem;
+      white-space: pre-line;
+    }
+    .loading-msg {
+      display: none;
+      margin-top: 18px;
+      font-weight: bold;
+      text-align: center;
+      color: #93c5fd;
+    }
+  </style>
+  <script>
+    function showThinkingMessage() {
+      document.getElementById("thinking-msg").style.display = "block";
+    }
+  </script>
+</head>
+<body>
+  <div class="card">
+    <h1>Upload Result</h1>
+    <p class="info">
+      ✅ File: <strong>{{ filename }}</strong><br />
+      ✅ Your question: <strong>{{ question }}</strong>
+    </p>
+
+    <h2>Excel Preview</h2>
+    <a href="/preview" target="_blank" style="color:#93c5fd;text-decoration:underline;">🔍 Click here to open Excel preview in a new tab</a>
+
+    <h2>AI Answer</h2>
+    <div class="ai-answer">
+      <p>{{ ai_answer }}</p>
+    </div>
+
+    {% if chart_url %}
+      <h2>Trend Chart</h2>
+      <img src="{{ chart_url }}" alt="Generated sales trend chart" style="width:100%;border-radius:12px;margin-bottom:25px;">
+    {% endif %}
+
+    <h2>Ask Another Question</h2>
+    <form method="POST" action="/ask" onsubmit="showThinkingMessage()">
+      <input type="text" name="follow_up_question" placeholder="e.g. What is net profit in 2021?" required>
+      <input type="submit" value="Ask">
+      <div id="thinking-msg" class="loading-msg">🤖 AI is thinking... please wait.</div>
+    </form>
+
+    <a href="/" class="button">Upload Another File</a>
+  </div>
+</body>
+</html>

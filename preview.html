@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Excel Preview</title>
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: #f4f4f9;
+      color: #1a202c;
+      padding: 40px;
+      font-size: 1.1rem;
+    }
+    .table-container {
+      width: 95%;
+      max-width: 1200px;
+      margin: auto;
+      background: #ffffff;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+      overflow-x: auto;
+    }
+    h1 {
+      text-align: center;
+      color: #2d3748;
+      margin-bottom: 20px;
+    }
+    table {
+      width: 100%;
+      font-size: 1rem;
+      background: #ffffff;
+      border-radius: 10px;
+      border-collapse: collapse;
+      color: #2d3748;
+    }
+    th, td {
+      padding: 16px;
+      text-align: left;
+      border-bottom: 1px solid #e2e8f0;
+    }
+    th {
+      background-color: #3182ce;
+      color: #ffffff;
+    }
+    tr:nth-child(even) {
+      background-color: #f7fafc;
+    }
+  </style>
+</head>
+<body>
+  <div class="table-container">
+    <h1>Excel Preview</h1>
+    {{ table | safe }}
+  </div>
+</body>
+</html>

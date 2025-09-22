@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Financial Model AI – Powered by DocuBridge</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap');
+    * { box-sizing: border-box; }
+    body {
+      font-family: 'Inter', sans-serif;
+      background: #0a0a0a;
+      color: #e0e7ff;
+      margin: 0;
+      padding: 60px 30px;
+      min-height: 100vh;
+      overflow-y: auto;
+      font-size: 1.2rem;
+    }
+    .container {
+      max-width: 900px;
+      background: rgba(15, 15, 15, 0.85);
+      backdrop-filter: blur(14px);
+      border-radius: 16px;
+      padding: 50px 60px;
+      box-shadow: 0 12px 50px rgba(0, 126, 255, 0.7);
+      border: 1.5px solid #006eff;
+      margin: 0 auto;
+    }
+    h1 {
+      font-weight: 600;
+      font-size: 3rem;
+      margin-bottom: 12px;
+      text-align: center;
+    }
+    .description {
+      font-weight: 400;
+      font-size: 1.3rem;
+      line-height: 1.6;
+      color: #cbd5e1;
+      margin-bottom: 25px;
+      text-align: center;
+    }
+    form { margin-top: 30px; }
+    form label {
+      display: block;
+      font-weight: 600;
+      margin-top: 15px;
+      margin-bottom: 8px;
+      color: #a0aec0;
+    }
+    form input[type="file"],
+    form input[type="text"] {
+      width: 100%;
+      padding: 16px;
+      border-radius: 10px;
+      border: 1.5px solid #3b82f6;
+      background: rgba(59, 130, 246, 0.15);
+      color: #e0e7ff;
+      font-size: 1.2rem;
+    }
+    form input[type="submit"] {
+      margin-top: 25px;
+      width: 100%;
+      padding: 18px;
+      font-weight: 700;
+      font-size: 1.3rem;
+      color: #0a0a0a;
+      background: #3b82f6;
+      border: none;
+      border-radius: 12px;
+      cursor: pointer;
+      box-shadow: 0 8px 20px rgba(59,130,246,0.6);
+    }
+    form input[type="submit"]:hover {
+      background: #60a5fa;
+      transform: translateY(-2px);
+    }
+    .loading-msg {
+      display: none;
+      margin-top: 20px;
+      font-weight: bold;
+      color: #93c5fd;
+      text-align: center;
+    }
+    .info-box {
+      border: 2px dashed #60a5fa;
+      border-radius: 14px;
+      padding: 25px;
+      margin-top: 35px;
+      text-align: center;
+      background: rgba(96, 165, 250, 0.1);
+      color: #bfdbfe;
+      font-weight: 500;
+      font-size: 1.3rem;
+    }
+  </style>
+  <script>
+    function showLoadingMessage() {
+      document.getElementById("loading-msg").style.display = "block";
+    }
+  </script>
+</head>
+<body>
+  <div class="container">
+    <h1>ModelMind AI</h1>
+    <p class="description">
+      Upload an Excel financial model and ask a question (e.g., “What is the total expense for 2021?”).
+      The AI will analyze your data and respond with a clear answer. No need to re-upload — ask follow-up questions too.
+    </p>
+    <form method="POST" action="/upload" enctype="multipart/form-data" onsubmit="showLoadingMessage()">
+      <label for="excel_file">📂 Choose Excel File:</label>
+      <input type="file" name="excel_file" accept=".xls,.xlsx" required>
+
+      <label for="sheet_name">🗂 Sheet Name (optional):</label>
+      <input type="text" name="sheet_name" placeholder="e.g. Income Statement">
+
+      <label for="user_question">❓ Your Question:</label>
+      <input type="text" name="user_question" placeholder="e.g. Why did Q4 revenue drop?" required>
+
+      <input type="submit" value="Submit">
+      <div id="loading-msg" class="loading-msg">Analyzing your data, please wait...</div>
+    </form>
+    <div class="info-box">
+      <h3>✅ Interactive Q&A</h3>
+      <p>Upload once. Ask unlimited questions. Get accurate insights — instantly.</p>
+    </div>
+  </div>
+</body>
+</html>
